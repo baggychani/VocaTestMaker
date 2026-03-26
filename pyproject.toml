@@ -1,0 +1,46 @@
+[project]
+name = "vocatestmaker"
+version = "1.1.0"
+description = "단어장·시험지·정답지 자동 생성기"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "openpyxl",
+    "reportlab",
+    "PyPDF2",
+    "Pillow",
+    "tkinterdnd2",
+    "kiwipiepy",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+]
+
+[dependency-groups]
+dev = [
+    "ruff",
+]
+
+# ─── Ruff 설정 ────────────────────────────────────────────
+[tool.ruff]
+# asset/, .venv/ 등 검사 제외 폴더
+exclude = [
+    "asset/",
+    "assets/",
+    ".venv/",
+    ".venv_new/",
+    "build/",
+    "dist/",
+    "__pycache__/",
+    "log/",
+]
+line-length = 120
+
+[tool.ruff.lint]
+# E: pycodestyle 오류, F: pyflakes, W: pycodestyle 경고
+select = ["E", "F", "W"]
+# E501: 줄 길이 초과 (기존 코드에 긴 줄이 많으므로 일단 무시)
+ignore = ["E501", "E402"]

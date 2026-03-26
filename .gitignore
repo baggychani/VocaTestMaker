@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# 가상환경
+.venv/
+.venv_new/
+venv/
+env/
+
+# 빌드 결과물
+build/
+dist/
+*.spec
+*.egg-info/
+
+# PyInstaller
+*.exe
+
+# 테스트/캐시
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 에디터
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 로그
+*.log
+logs/
+log/
+
+# 환경 변수 (API 키 등 민감 정보)
+.env
+.env.*
+
+# 임시 파일
+*.tmp
+*.bak
+
+# 생성된 결과물 (PDF 등)
+*.pdf
